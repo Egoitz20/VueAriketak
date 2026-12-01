@@ -4,6 +4,7 @@ import ariketaC4 from './ariketak/04/ariketaC4.vue'
 import AriketaC5 from './ariketak/05/ariketaC5.vue'
 import AriketaC8 from './ariketak/08/ariketaC8.vue'
 import AriketaC10 from './ariketak/10/ariketaC10.vue'
+import AriketaC11 from './ariketak/11/ariketaC11.vue'
 import ref from './ejemplos/ref.vue'
 import computed from './ejemplos/computed.vue'
 import evento from './ejemplos/evento.vue'
@@ -58,6 +59,11 @@ const visualizacion = true
   <h1>10 Ariketa</h1>
   <div class="A10">
     <AriketaC10 />
+  </div>
+
+  <h1>11 Ariketa</h1>
+  <div class="A10">
+    <AriketaC11 />
   </div>
 </template>
 
